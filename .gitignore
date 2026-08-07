@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+!.env.example
+*.log
+.DS_Store
+public/images/profile-photo.png
+public/Namal-Tharindu-Software-Engineer-Resume.pdf

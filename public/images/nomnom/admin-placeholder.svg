@@ -1,0 +1,44 @@
+<svg width="1440" height="920" viewBox="0 0 1440 920" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1440" height="920" rx="24" fill="#F6F2E8"/>
+  <rect width="256" height="920" fill="#182C25"/>
+  <circle cx="54" cy="58" r="20" fill="#F08A5D"/>
+  <text x="86" y="66" fill="#FFF8E9" font-family="Arial" font-size="24" font-weight="700">NomNom LK</text>
+  <text x="36" y="150" fill="#A7B9B0" font-family="monospace" font-size="14">OVERVIEW</text>
+  <rect x="24" y="178" width="208" height="48" rx="8" fill="#29483C"/>
+  <text x="50" y="208" fill="#FFF8E9" font-family="Arial" font-size="16">Dashboard</text>
+  <text x="50" y="270" fill="#A7B9B0" font-family="Arial" font-size="16">Offers</text>
+  <text x="50" y="324" fill="#A7B9B0" font-family="Arial" font-size="16">Restaurants</text>
+  <text x="50" y="378" fill="#A7B9B0" font-family="Arial" font-size="16">Categories</text>
+  <text x="50" y="432" fill="#A7B9B0" font-family="Arial" font-size="16">Users</text>
+  <text x="304" y="82" fill="#1D2B27" font-family="Arial" font-size="36" font-weight="700">Good morning, Namal</text>
+  <text x="304" y="116" fill="#697A74" font-family="Arial" font-size="16">Here is what is happening across your platform.</text>
+  <rect x="304" y="164" width="250" height="138" rx="14" fill="white"/>
+  <rect x="578" y="164" width="250" height="138" rx="14" fill="white"/>
+  <rect x="852" y="164" width="250" height="138" rx="14" fill="white"/>
+  <rect x="1126" y="164" width="250" height="138" rx="14" fill="white"/>
+  <text x="328" y="202" fill="#7A8A84" font-family="monospace" font-size="13">ACTIVE OFFERS</text>
+  <text x="328" y="264" fill="#1D2B27" font-family="Arial" font-size="38" font-weight="700">--</text>
+  <text x="602" y="202" fill="#7A8A84" font-family="monospace" font-size="13">RESTAURANTS</text>
+  <text x="602" y="264" fill="#1D2B27" font-family="Arial" font-size="38" font-weight="700">--</text>
+  <text x="876" y="202" fill="#7A8A84" font-family="monospace" font-size="13">USERS</text>
+  <text x="876" y="264" fill="#1D2B27" font-family="Arial" font-size="38" font-weight="700">--</text>
+  <text x="1150" y="202" fill="#7A8A84" font-family="monospace" font-size="13">SAVES</text>
+  <text x="1150" y="264" fill="#1D2B27" font-family="Arial" font-size="38" font-weight="700">--</text>
+  <rect x="304" y="330" width="688" height="520" rx="14" fill="white"/>
+  <text x="336" y="378" fill="#1D2B27" font-family="Arial" font-size="20" font-weight="700">Offer activity</text>
+  <path d="M354 730C450 700 480 540 580 602C680 664 720 438 820 482C900 517 920 425 960 410" stroke="#F08A5D" stroke-width="6" stroke-linecap="round"/>
+  <path d="M354 770H950M354 680H950M354 590H950M354 500H950M354 410H950" stroke="#E8ECE9"/>
+  <rect x="1016" y="330" width="360" height="520" rx="14" fill="white"/>
+  <text x="1048" y="378" fill="#1D2B27" font-family="Arial" font-size="20" font-weight="700">Recent offers</text>
+  <rect x="1048" y="416" width="72" height="72" rx="10" fill="#F4D8C8"/>
+  <rect x="1048" y="512" width="72" height="72" rx="10" fill="#D9E9D7"/>
+  <rect x="1048" y="608" width="72" height="72" rx="10" fill="#F3E6BD"/>
+  <text x="1140" y="445" fill="#1D2B27" font-family="Arial" font-size="15" font-weight="700">Weekend combo</text>
+  <text x="1140" y="470" fill="#7A8A84" font-family="Arial" font-size="13">Colombo Kitchen</text>
+  <text x="1140" y="541" fill="#1D2B27" font-family="Arial" font-size="15" font-weight="700">Lunch special</text>
+  <text x="1140" y="566" fill="#7A8A84" font-family="Arial" font-size="13">Green Bowl</text>
+  <text x="1140" y="637" fill="#1D2B27" font-family="Arial" font-size="15" font-weight="700">Family feast</text>
+  <text x="1140" y="662" fill="#7A8A84" font-family="Arial" font-size="13">Spice Route</text>
+  <rect x="1128" y="866" width="280" height="30" rx="15" fill="#182C25"/>
+  <text x="1268" y="887" fill="#FFF8E9" font-family="monospace" font-size="12" text-anchor="middle">DEVELOPMENT PLACEHOLDER</text>
+</svg>

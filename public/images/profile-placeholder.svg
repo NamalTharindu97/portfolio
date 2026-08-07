@@ -1,0 +1,11 @@
+<svg width="900" height="1100" viewBox="0 0 900 1100" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="1100" fill="#10181C"/>
+  <path d="M0 864L900 524V1100H0V864Z" fill="#14262C"/>
+  <path d="M0 936L900 596" stroke="#35D0BA" stroke-opacity=".18"/>
+  <path d="M0 1020L900 680" stroke="#35D0BA" stroke-opacity=".1"/>
+  <circle cx="450" cy="410" r="144" fill="#1B3036" stroke="#35D0BA" stroke-opacity=".35" stroke-width="2"/>
+  <path d="M214 920C214 750 320 630 450 630C580 630 686 750 686 920" fill="#1B3036" stroke="#35D0BA" stroke-opacity=".35" stroke-width="2"/>
+  <text x="450" y="435" fill="#E8F0ED" font-family="Arial, sans-serif" font-size="72" font-weight="700" text-anchor="middle">NT</text>
+  <text x="54" y="64" fill="#6E898D" font-family="monospace" font-size="18" letter-spacing="3">PORTRAIT PLACEHOLDER</text>
+  <text x="54" y="1040" fill="#35D0BA" font-family="monospace" font-size="18" letter-spacing="3">NAMAL THARINDU / SOFTWARE ENGINEER</text>
+</svg>
