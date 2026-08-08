@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono, Space_Grotesk } from "next/font/google";
 import { portfolio, siteUrl } from "@/data/portfolio";
 import "./globals.css";
 
@@ -10,6 +10,11 @@ const sans = Geist({
 
 const mono = Geist_Mono({
   variable: "--font-mono",
+  subsets: ["latin"],
+});
+
+const display = Space_Grotesk({
+  variable: "--font-display",
   subsets: ["latin"],
 });
 
@@ -59,7 +64,9 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className={`${sans.variable} ${mono.variable}`}>{children}</body>
+      <body className={`${sans.variable} ${mono.variable} ${display.variable}`}>
+        {children}
+      </body>
     </html>
   );
 }

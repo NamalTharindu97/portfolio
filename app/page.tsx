@@ -86,12 +86,12 @@ export default function Home() {
                 <span className="status-dot" /> {portfolio.availability}
               </div>
               <h1>
-                Building reliable <span>full-stack</span> and cloud systems.
+                Engineering reliable products from <span>interface</span> to infrastructure.
               </h1>
               <p className="hero-intro">
-                I&apos;m {portfolio.name}, a Software Engineer with more than three
-                years of experience developing web applications, backend services,
-                APIs and production systems.
+                I&apos;m {portfolio.name}. I turn complex requirements into maintainable
+                web applications, backend services, APIs and cloud systems, backed by
+                more than three years of production engineering experience.
               </p>
               <div className="hero-actions">
                 <a className="button button-primary" href="#work">
@@ -159,7 +159,7 @@ export default function Home() {
             <div className="section-heading split-heading">
               <div>
                 <span className="eyebrow">Selected work / 01</span>
-                <h2>A product built end to end.</h2>
+                <h2>One product. Every layer.</h2>
               </div>
               <p>
                 Product thinking, system design and hands-on implementation brought
@@ -172,18 +172,19 @@ export default function Home() {
                 <Image
                   className="admin-screen"
                   src={portfolio.project.images[0]}
-                  alt="Placeholder NomNom LK administration dashboard interface"
-                  width={1440}
-                  height={920}
+                  alt="NomNom LK administration dashboard showing platform analytics"
+                  width={1920}
+                  height={989}
+                  unoptimized
                 />
                 <Image
                   className="mobile-screen"
                   src={portfolio.project.images[1]}
-                  alt="Placeholder NomNom LK mobile application interface"
-                  width={900}
-                  height={1200}
+                  alt="NomNom LK mobile app showing food offers and restaurant deals"
+                  width={622}
+                  height={1264}
+                  unoptimized
                 />
-                <span className="placeholder-note">Placeholder product visuals</span>
               </div>
 
               <div className="project-content">
@@ -229,7 +230,7 @@ export default function Home() {
           <div className="container experience-grid">
             <div className="section-heading sticky-heading">
               <span className="eyebrow">Experience / 2023-now</span>
-              <h2>Engineering for real production systems.</h2>
+              <h2>Ownership beyond the merge.</h2>
               <p>
                 Working across delivery and support, with ownership extending beyond
                 the merge to deployment, monitoring and diagnosis.
@@ -266,7 +267,7 @@ export default function Home() {
             <div className="section-heading split-heading">
               <div>
                 <span className="eyebrow">Expertise / What I do</span>
-                <h2>Across the product lifecycle.</h2>
+                <h2>Built across the product lifecycle.</h2>
               </div>
               <p>
                 From interface details to service boundaries and production telemetry,
@@ -308,7 +309,7 @@ export default function Home() {
           <div className="container">
             <div className="section-heading compact-heading">
               <span className="eyebrow">How I work</span>
-              <h2>Pragmatic engineering, without the shortcuts.</h2>
+              <h2>Pragmatic engineering. No fragile shortcuts.</h2>
             </div>
             <div className="principle-grid">
               {portfolio.principles.map((principle, index) => (
@@ -326,7 +327,7 @@ export default function Home() {
           <div className="container about-grid">
             <div>
               <span className="eyebrow">About / Beyond the stack</span>
-              <h2>I like understanding how the whole system works.</h2>
+              <h2>Curious about the whole system, not just my layer.</h2>
             </div>
             <div className="about-copy">
               <p className="about-lead">

@@ -229,10 +229,11 @@ summary:focus-visible {
 .hero h1 {
   max-width: 800px;
   margin: 26px 0 28px;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: clamp(3.3rem, 7.2vw, 6.65rem);
-  font-weight: 570;
-  letter-spacing: -0.068em;
-  line-height: 0.94;
+  font-weight: 620;
+  letter-spacing: -0.062em;
+  line-height: 0.93;
 }
 
 .hero h1 span {
@@ -451,9 +452,10 @@ summary:focus-visible {
 .about-section h2,
 .contact-section h2 {
   margin: 18px 0 0;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: clamp(2.4rem, 5vw, 4.8rem);
-  font-weight: 530;
-  letter-spacing: -0.058em;
+  font-weight: 590;
+  letter-spacing: -0.052em;
   line-height: 1.03;
 }
 
@@ -497,31 +499,16 @@ summary:focus-visible {
   border: 1px solid #37464a;
   border-radius: 12px;
   box-shadow: 0 40px 80px rgba(0, 0, 0, 0.45);
-  transform: perspective(1500px) rotateX(2deg) rotateY(3deg);
 }
 
 .mobile-screen {
   position: absolute;
   right: 1%;
   bottom: -12%;
-  width: 29%;
+  width: 24%;
+  max-width: 300px;
   height: auto;
   filter: drop-shadow(0 30px 45px rgba(0, 0, 0, 0.5));
-  transform: rotate(2deg);
-}
-
-.placeholder-note {
-  position: absolute;
-  bottom: 22px;
-  left: 22px;
-  padding: 8px 11px;
-  color: var(--warm);
-  border: 1px solid rgba(231, 169, 107, 0.35);
-  background: rgba(11, 17, 20, 0.82);
-  font-family: var(--font-mono), monospace;
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 .project-content {
@@ -538,8 +525,9 @@ summary:focus-visible {
 .project-content h3 {
   grid-column: 1;
   margin: 12px 0 0;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: 3rem;
-  font-weight: 560;
+  font-weight: 620;
   letter-spacing: -0.06em;
   line-height: 1;
 }
@@ -672,8 +660,9 @@ summary:focus-visible {
 
 .experience-topline h3 {
   margin: 12px 0 3px;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: 1.75rem;
-  font-weight: 560;
+  font-weight: 620;
   letter-spacing: -0.035em;
 }
 
@@ -752,8 +741,9 @@ summary:focus-visible {
 
 .capability h3 {
   margin: 0 0 18px;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: 1.55rem;
-  font-weight: 560;
+  font-weight: 620;
   letter-spacing: -0.035em;
 }
 
@@ -809,12 +799,14 @@ summary:focus-visible {
 }
 
 .principles-section {
-  color: #18211f;
-  background: #dfe8e4;
+  color: var(--paper);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(53, 208, 186, 0.08), transparent 28%),
+    var(--ink-soft);
 }
 
 .principles-section .eyebrow {
-  color: #59706b;
+  color: var(--dim);
 }
 
 .compact-heading {
@@ -825,25 +817,31 @@ summary:focus-visible {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   margin-top: 80px;
-  border-top: 1px solid #b6c6c1;
-  border-left: 1px solid #b6c6c1;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
 }
 
 .principle-grid article {
   min-height: 290px;
   padding: 30px;
-  border-right: 1px solid #b6c6c1;
-  border-bottom: 1px solid #b6c6c1;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background 180ms ease;
+}
+
+.principle-grid article:hover {
+  background: rgba(53, 208, 186, 0.035);
 }
 
 .principle-grid article > span {
-  color: #087667;
+  color: var(--accent);
   font-family: var(--font-mono), monospace;
   font-size: 0.68rem;
 }
 
 .principle-grid h3 {
   margin: 70px 0 16px;
+  font-family: var(--font-display), Arial, sans-serif;
   font-size: 1.25rem;
   font-weight: 650;
   letter-spacing: -0.035em;
@@ -851,7 +849,7 @@ summary:focus-visible {
 
 .principle-grid p {
   margin: 0;
-  color: #5c6f6a;
+  color: var(--muted);
   font-size: 0.87rem;
 }
 
@@ -1261,11 +1259,6 @@ footer {
   .mobile-screen {
     bottom: -4%;
     width: 40%;
-  }
-
-  .placeholder-note {
-    bottom: 10px;
-    left: 10px;
   }
 
   .project-content {

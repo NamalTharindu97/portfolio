@@ -106,8 +106,8 @@ export const portfolio = {
     github: "https://github.com/NamalTharindu97/nomnom-lk",
     live: "https://admin.nomnomlk.com",
     images: [
-      "/images/nomnom/admin-placeholder.svg",
-      "/images/nomnom/mobile-placeholder.svg",
+      "/images/nomnom/admin.webp",
+      "/images/nomnom/mobile.webp",
     ],
   },
   principles: [
