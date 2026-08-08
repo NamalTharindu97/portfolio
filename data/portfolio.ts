@@ -6,7 +6,7 @@ export const portfolio = {
   email: "NamalA701997@gmail.com",
   availability: "Open to remote international opportunities",
   profileImage: "/images/profile-photo.webp",
-  resumeUrl: null as string | null,
+  resumeUrl: "/Namal-Tharindu-Software-Engineer-Resume.pdf" as string | null,
   social: {
     github: "https://github.com/NamalTharindu97",
     linkedin: "https://linkedin.com/in/namal-tharindu-b87597216",

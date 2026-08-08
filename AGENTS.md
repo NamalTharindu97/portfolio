@@ -15,7 +15,7 @@
 ## Assets And Privacy
 
 - `public/images/profile-photo.webp` is the tracked, web-optimized portrait. The source PNG is intentionally ignored; do not force-add it.
-- The current resume PDF is intentionally ignored because it contains private reference contact details. Keep `portfolio.resumeUrl` null until a public-safe PDF is added; otherwise the deployed download link will be broken or expose private data.
+- The resume PDF is committed and served from `public/Namal-Tharindu-Software-Engineer-Resume.pdf`; `portfolio.resumeUrl` references it. Replacing it means updating the file (and its path in `data/portfolio.ts` if renamed).
 - NomNom uses real, optimized WebP screenshots; their source PNGs are intentionally ignored. The social preview remains a placeholder SVG.
 
 ## Deployment Metadata

@@ -22,6 +22,6 @@ npm run build
 
 Portfolio content and asset paths are defined in `data/portfolio.ts`. Development placeholder assets are stored under `public/images/`.
 
-The public resume is intentionally excluded until a version without private reference contact details is available. Add the safe PDF under `public/` and update `resumeUrl` in `data/portfolio.ts` to enable the download action.
+The resume is served from `public/Namal-Tharindu-Software-Engineer-Resume.pdf` and referenced by `resumeUrl` in `data/portfolio.ts`. To replace it, swap the file (updating the path in `data/portfolio.ts` if you rename it).
 
 Set `NEXT_PUBLIC_SITE_URL` to the deployed URL so canonical, sitemap and social metadata use the correct domain.
